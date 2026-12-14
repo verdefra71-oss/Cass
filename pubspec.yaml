@@ -1,7 +1,7 @@
 name: gestione_familiare
 description: App semplice per la gestione familiare di entrate e uscite.
 publish_to: "none"
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: ">=3.5.0 <4.0.0"
@@ -23,9 +23,9 @@ flutter_launcher_icons:
   android: true
   ios: false
   image_path: "assets/icon.png"
+  adaptive_icon_background: "#5B0A9E"
+  adaptive_icon_foreground: "assets/icon.png"
 
 flutter:
   uses-material-design: true
-  assets:
-    - assets/icon.png
 
