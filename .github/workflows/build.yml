@@ -13,8 +13,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Flutter 3.35.3 + Gradle 8.12: use JDK 17, not the runner default JDK 25.
-      - name: Setup Java
+      # Gradle 8.12 / Android Gradle Plugin di Flutter 3.35.3 non
+      # supportano il JDK 25 predefinito del runner: senza questa
+      # impostazione la build fallisce con "25.0.5.1".
+      - name: Setup Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
